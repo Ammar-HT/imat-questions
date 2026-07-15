@@ -1,0 +1,2960 @@
+{
+  "version": 1,
+  "total": 211,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Which organelle produces ATP via oxidative phosphorylation?",
+      "options": [
+        "Ribosome",
+        "Mitochondria",
+        "Golgi apparatus",
+        "Lysosome"
+      ],
+      "correct_answer": 1,
+      "explanation": "Mitochondria are the site of aerobic respiration and ATP synthesis via the electron transport chain and ATP synthase on their inner membrane.",
+      "topic": "biology",
+      "difficulty": "medium"
+    },
+    {
+      "id": 2,
+      "question": "What does the smooth endoplasmic reticulum primarily do?",
+      "options": [
+        "Protein synthesis",
+        "Lipid synthesis and detoxification",
+        "DNA replication",
+        "ATP production"
+      ],
+      "correct_answer": 1,
+      "explanation": "The smooth ER lacks ribosomes and is involved in lipid synthesis, steroid hormone production, and detoxification.",
+      "topic": "biology",
+      "difficulty": "medium"
+    },
+    {
+      "id": 3,
+      "question": "What is the fluid mosaic model?",
+      "options": [
+        "A rigid bilayer of proteins",
+        "A flexible phospholipid bilayer with embedded proteins",
+        "A solid membrane of cholesterol",
+        "A single layer of glycoproteins"
+      ],
+      "correct_answer": 1,
+      "explanation": "The fluid mosaic model describes the cell membrane as a flexible phospholipid bilayer with proteins embedded throughout, free to move laterally.",
+      "topic": "biology",
+      "difficulty": "medium"
+    },
+    {
+      "id": 4,
+      "question": "What is the role of the Golgi apparatus?",
+      "options": [
+        "Energy production",
+        "Protein modification and packaging",
+        "DNA transcription",
+        "Lipid breakdown"
+      ],
+      "correct_answer": 1,
+      "explanation": "The Golgi apparatus modifies, sorts, and packages proteins and lipids for secretion or delivery to other organelles.",
+      "topic": "biology",
+      "difficulty": "medium"
+    },
+    {
+      "id": 5,
+      "question": "Which junction allows direct chemical communication between adjacent cells?",
+      "options": [
+        "Tight junction",
+        "Desmosome",
+        "Gap junction",
+        "Adherens junction"
+      ],
+      "correct_answer": 2,
+      "explanation": "Gap junctions are channels that allow ions and small molecules to pass directly between adjacent cells.",
+      "topic": "biology",
+      "difficulty": "medium"
+    },
+    {
+      "id": 6,
+      "question": "What is the primary function of lysosomes?",
+      "options": [
+        "Protein synthesis",
+        "Intracellular digestion",
+        "ATP production",
+        "Cell division"
+      ],
+      "correct_answer": 1,
+      "explanation": "Lysosomes contain hydrolytic enzymes that break down macromolecules, old organelles, and foreign particles.",
+      "topic": "biology",
+      "difficulty": "medium"
+    },
+    {
+      "id": 7,
+      "question": "Which process moves substances AGAINST their concentration gradient?",
+      "options": [
+        "Osmosis",
+        "Simple diffusion",
+        "Active transport",
+        "Facilitated diffusion"
+      ],
+      "correct_answer": 2,
+      "explanation": "Active transport uses ATP to move molecules against their concentration gradient, from low to high concentration.",
+      "topic": "biology",
+      "difficulty": "medium"
+    },
+    {
+      "id": 8,
+      "question": "What is the function of the nucleolus?",
+      "options": [
+        "DNA replication",
+        "rRNA synthesis and ribosome assembly",
+        "Protein translation",
+        "Lipid synthesis"
+      ],
+      "correct_answer": 1,
+      "explanation": "The nucleolus synthesises ribosomal RNA (rRNA) and assembles ribosomal subunits inside the nucleus.",
+      "topic": "biology",
+      "difficulty": "medium"
+    },
+    {
+      "id": 9,
+      "question": "Which feature is absent in prokaryotic cells?",
+      "options": [
+        "Cell wall",
+        "Plasma membrane",
+        "Membrane-bound nucleus",
+        "Ribosomes"
+      ],
+      "correct_answer": 2,
+      "explanation": "Prokaryotes lack a membrane-bound nucleus. Their DNA is in the nucleoid region. They have cell walls, plasma membranes, and 70S ribosomes.",
+      "topic": "biology",
+      "difficulty": "medium"
+    },
+    {
+      "id": 10,
+      "question": "What happens to a cell placed in a hypertonic solution?",
+      "options": [
+        "It swells",
+        "It lyses",
+        "It shrinks (crenation)",
+        "It remains unchanged"
+      ],
+      "correct_answer": 2,
+      "explanation": "In a hypertonic solution, water leaves the cell by osmosis, causing it to shrink or undergo crenation.",
+      "topic": "biology",
+      "difficulty": "medium"
+    },
+    {
+      "id": 11,
+      "question": "In which phase of mitosis do chromosomes align at the cell equator?",
+      "options": [
+        "Prophase",
+        "Anaphase",
+        "Metaphase",
+        "Telophase"
+      ],
+      "correct_answer": 2,
+      "explanation": "During metaphase, chromosomes align along the metaphase plate, attached to spindle fibres from both poles.",
+      "topic": "biology",
+      "difficulty": "medium"
+    },
+    {
+      "id": 12,
+      "question": "What is a homozygous genotype?",
+      "options": [
+        "Two different alleles",
+        "Two identical alleles",
+        "One dominant allele only",
+        "No alleles"
+      ],
+      "correct_answer": 1,
+      "explanation": "A homozygous genotype has two identical alleles for a gene (e.g. AA or aa).",
+      "topic": "biology",
+      "difficulty": "medium"
+    },
+    {
+      "id": 13,
+      "question": "In Aa x Aa, what is the expected phenotypic ratio?",
+      "options": [
+        "1:1",
+        "1:2:1",
+        "3:1",
+        "9:3:3:1"
+      ],
+      "correct_answer": 2,
+      "explanation": "Aa x Aa produces 1AA:2Aa:1aa. Since A is dominant the phenotypic ratio is 3 dominant : 1 recessive.",
+      "topic": "biology",
+      "difficulty": "medium"
+    },
+    {
+      "id": 14,
+      "question": "What is a frameshift mutation?",
+      "options": [
+        "A point mutation changing one base",
+        "Insertion or deletion not in multiples of 3",
+        "A mutation in a non-coding region",
+        "A silent mutation"
+      ],
+      "correct_answer": 1,
+      "explanation": "A frameshift occurs when bases inserted or deleted are not multiples of 3, shifting the reading frame and altering all downstream amino acids.",
+      "topic": "biology",
+      "difficulty": "medium"
+    },
+    {
+      "id": 15,
+      "question": "What is the role of helicase in DNA replication?",
+      "options": [
+        "Synthesises new DNA",
+        "Joins Okazaki fragments",
+        "Unwinds the double helix",
+        "Adds RNA primers"
+      ],
+      "correct_answer": 2,
+      "explanation": "Helicase unwinds the DNA double helix at the replication fork by breaking hydrogen bonds between base pairs.",
+      "topic": "biology",
+      "difficulty": "medium"
+    },
+    {
+      "id": 16,
+      "question": "What is the central dogma of molecular biology?",
+      "options": [
+        "RNA→DNA→Protein",
+        "DNA→RNA→Protein",
+        "Protein→RNA→DNA",
+        "DNA→Protein→RNA"
+      ],
+      "correct_answer": 1,
+      "explanation": "The central dogma: DNA is transcribed to RNA, which is translated into protein.",
+      "topic": "biology",
+      "difficulty": "medium"
+    },
+    {
+      "id": 17,
+      "question": "How many chromosomes does a normal human somatic cell contain?",
+      "options": [
+        "23",
+        "44",
+        "46",
+        "48"
+      ],
+      "correct_answer": 2,
+      "explanation": "Human somatic cells are diploid with 46 chromosomes (23 pairs). Gametes are haploid with 23.",
+      "topic": "biology",
+      "difficulty": "medium"
+    },
+    {
+      "id": 18,
+      "question": "Which RNA type carries amino acids to the ribosome?",
+      "options": [
+        "mRNA",
+        "rRNA",
+        "tRNA",
+        "snRNA"
+      ],
+      "correct_answer": 2,
+      "explanation": "tRNA carries specific amino acids to the ribosome, matching its anticodon to mRNA codons.",
+      "topic": "biology",
+      "difficulty": "medium"
+    },
+    {
+      "id": 19,
+      "question": "What is the SA node's function?",
+      "options": [
+        "Pumps blood to lungs",
+        "Acts as the heart's pacemaker",
+        "Prevents backflow",
+        "Regulates blood pressure"
+      ],
+      "correct_answer": 1,
+      "explanation": "The SA node in the right atrium generates electrical impulses initiating each heartbeat — the natural pacemaker.",
+      "topic": "biology",
+      "difficulty": "medium"
+    },
+    {
+      "id": 20,
+      "question": "Which vessel carries oxygenated blood from lungs to heart?",
+      "options": [
+        "Pulmonary artery",
+        "Aorta",
+        "Pulmonary vein",
+        "Vena cava"
+      ],
+      "correct_answer": 2,
+      "explanation": "The pulmonary veins carry oxygenated blood from the lungs to the left atrium.",
+      "topic": "biology",
+      "difficulty": "medium"
+    },
+    {
+      "id": 21,
+      "question": "Which hormone promotes glucose uptake by cells?",
+      "options": [
+        "Glucagon",
+        "Adrenaline",
+        "Insulin",
+        "Cortisol"
+      ],
+      "correct_answer": 2,
+      "explanation": "Insulin, from pancreatic beta cells, promotes glucose uptake and glycogen synthesis, lowering blood glucose.",
+      "topic": "biology",
+      "difficulty": "medium"
+    },
+    {
+      "id": 22,
+      "question": "What is the role of alveoli?",
+      "options": [
+        "Transport oxygen in blood",
+        "Provide large surface area for gas exchange",
+        "Filter air",
+        "Produce surfactant only"
+      ],
+      "correct_answer": 1,
+      "explanation": "Alveoli are tiny air sacs providing an enormous surface area for efficient O2 and CO2 exchange.",
+      "topic": "biology",
+      "difficulty": "medium"
+    },
+    {
+      "id": 23,
+      "question": "What does the corpus luteum secrete?",
+      "options": [
+        "FSH",
+        "Progesterone and oestrogen",
+        "LH",
+        "Testosterone"
+      ],
+      "correct_answer": 1,
+      "explanation": "The corpus luteum secretes progesterone and oestrogen after ovulation to maintain the uterine lining.",
+      "topic": "biology",
+      "difficulty": "medium"
+    },
+    {
+      "id": 24,
+      "question": "Which brain region controls breathing rate?",
+      "options": [
+        "Cerebellum",
+        "Cerebral cortex",
+        "Medulla oblongata",
+        "Hypothalamus"
+      ],
+      "correct_answer": 2,
+      "explanation": "The medulla oblongata contains the respiratory centre that controls breathing rate and depth.",
+      "topic": "biology",
+      "difficulty": "medium"
+    },
+    {
+      "id": 25,
+      "question": "What is the function of bile?",
+      "options": [
+        "Chemically digests fats",
+        "Emulsifies fats to increase surface area for lipase",
+        "Digests proteins",
+        "Neutralises all stomach acid"
+      ],
+      "correct_answer": 1,
+      "explanation": "Bile emulsifies fats, breaking large fat globules into smaller droplets to increase lipase surface area.",
+      "topic": "biology",
+      "difficulty": "medium"
+    },
+    {
+      "id": 26,
+      "question": "What is natural selection?",
+      "options": [
+        "Random allele frequency changes",
+        "Differential survival based on heritable traits",
+        "Artificial breeding",
+        "Mutation-driven evolution only"
+      ],
+      "correct_answer": 1,
+      "explanation": "Natural selection: individuals with heritable traits better suited to their environment survive and reproduce more.",
+      "topic": "biology",
+      "difficulty": "medium"
+    },
+    {
+      "id": 27,
+      "question": "What is genetic drift?",
+      "options": [
+        "Selection-driven change",
+        "Random allele frequency fluctuations in small populations",
+        "Gene flow between populations",
+        "Directed evolutionary change"
+      ],
+      "correct_answer": 1,
+      "explanation": "Genetic drift refers to random allele frequency changes, especially significant in small populations.",
+      "topic": "biology",
+      "difficulty": "medium"
+    },
+    {
+      "id": 28,
+      "question": "What is convergent evolution?",
+      "options": [
+        "Related species diverging",
+        "Unrelated species independently evolving similar traits",
+        "Coevolution of predator and prey",
+        "Adaptive radiation"
+      ],
+      "correct_answer": 1,
+      "explanation": "Convergent evolution: unrelated organisms independently evolve similar traits in response to similar environmental pressures.",
+      "topic": "biology",
+      "difficulty": "medium"
+    },
+    {
+      "id": 29,
+      "question": "What are antibodies?",
+      "options": [
+        "Proteins produced by T cells",
+        "Y-shaped proteins from B cells binding specific antigens",
+        "Enzymes digesting bacteria",
+        "Molecules on pathogen surfaces"
+      ],
+      "correct_answer": 1,
+      "explanation": "Antibodies are Y-shaped proteins produced by plasma cells (B cells) that bind specifically to antigens.",
+      "topic": "biology",
+      "difficulty": "medium"
+    },
+    {
+      "id": 30,
+      "question": "What distinguishes a virus from a bacterium?",
+      "options": [
+        "Viruses have cell walls",
+        "Viruses require a host cell to replicate; bacteria replicate independently",
+        "Viruses are larger",
+        "Bacteria lack nucleic acid"
+      ],
+      "correct_answer": 1,
+      "explanation": "Viruses cannot replicate independently — they hijack host cell machinery. Bacteria are living cells that replicate on their own.",
+      "topic": "biology",
+      "difficulty": "medium"
+    },
+    {
+      "id": 31,
+      "question": "What is the net ATP gain from glycolysis?",
+      "options": [
+        "38",
+        "2",
+        "4",
+        "32"
+      ],
+      "correct_answer": 1,
+      "explanation": "Glycolysis produces 4 ATP but uses 2, giving a net gain of 2 ATP per glucose molecule.",
+      "topic": "biology",
+      "difficulty": "medium"
+    },
+    {
+      "id": 32,
+      "question": "Where does the Krebs cycle occur?",
+      "options": [
+        "Cytoplasm",
+        "Mitochondrial matrix",
+        "Inner mitochondrial membrane",
+        "Nucleus"
+      ],
+      "correct_answer": 1,
+      "explanation": "The Krebs cycle occurs in the mitochondrial matrix, producing CO2, NADH, FADH2, and GTP.",
+      "topic": "biology",
+      "difficulty": "medium"
+    },
+    {
+      "id": 33,
+      "question": "What is the final electron acceptor in the electron transport chain?",
+      "options": [
+        "NAD+",
+        "FAD",
+        "CO2",
+        "Oxygen"
+      ],
+      "correct_answer": 3,
+      "explanation": "Oxygen is the final electron acceptor, accepting electrons to form water: 2H+ + 2e- + 1/2O2 → H2O.",
+      "topic": "biology",
+      "difficulty": "medium"
+    },
+    {
+      "id": 34,
+      "question": "What is the overall equation for photosynthesis?",
+      "options": [
+        "6CO2+6H2O+light→C6H12O6+6O2",
+        "6O2+C6H12O6→6CO2+6H2O",
+        "CO2+H2O→CH4+O2",
+        "6CO2+12H2→C6H12O6+6H2O"
+      ],
+      "correct_answer": 0,
+      "explanation": "Photosynthesis: 6CO2 + 6H2O + light energy → C6H12O6 + 6O2.",
+      "topic": "biology",
+      "difficulty": "medium"
+    },
+    {
+      "id": 35,
+      "question": "What is the function of xylem?",
+      "options": [
+        "Transport sugars from leaves",
+        "Transport water and minerals upward from roots",
+        "Perform photosynthesis",
+        "Store starch"
+      ],
+      "correct_answer": 1,
+      "explanation": "Xylem transports water and dissolved minerals upward from roots to leaves via the transpiration stream.",
+      "topic": "biology",
+      "difficulty": "medium"
+    },
+    {
+      "id": 36,
+      "question": "What controls stomatal opening?",
+      "options": [
+        "Root pressure",
+        "Guard cell turgor pressure changes",
+        "Auxin concentration only",
+        "Temperature alone"
+      ],
+      "correct_answer": 1,
+      "explanation": "Guard cells change shape based on turgor pressure: turgid = stomata open, flaccid = stomata closed.",
+      "topic": "biology",
+      "difficulty": "medium"
+    },
+    {
+      "id": 37,
+      "question": "What is apoptosis?",
+      "options": [
+        "Uncontrolled cell growth",
+        "Programmed cell death",
+        "Cell division",
+        "Cell differentiation"
+      ],
+      "correct_answer": 1,
+      "explanation": "Apoptosis is programmed cell death — an orderly, essential process for development and removal of damaged cells.",
+      "topic": "biology",
+      "difficulty": "medium"
+    },
+    {
+      "id": 38,
+      "question": "What is the resting membrane potential of a typical neuron?",
+      "options": [
+        "0 mV",
+        "+70 mV",
+        "-70 mV",
+        "+40 mV"
+      ],
+      "correct_answer": 2,
+      "explanation": "The resting membrane potential is approximately -70 mV, maintained by the Na+/K+ ATPase pump.",
+      "topic": "biology",
+      "difficulty": "medium"
+    },
+    {
+      "id": 39,
+      "question": "What happens during depolarisation of an action potential?",
+      "options": [
+        "K+ flows out",
+        "Na+ flows into the cell",
+        "Cl- flows in",
+        "The cell becomes more negative"
+      ],
+      "correct_answer": 1,
+      "explanation": "During depolarisation, voltage-gated Na+ channels open and Na+ rapidly flows in, making the inside more positive.",
+      "topic": "biology",
+      "difficulty": "medium"
+    },
+    {
+      "id": 40,
+      "question": "What bond holds complementary DNA base pairs together?",
+      "options": [
+        "Covalent bonds",
+        "Ionic bonds",
+        "Hydrogen bonds",
+        "Van der Waals forces"
+      ],
+      "correct_answer": 2,
+      "explanation": "Complementary DNA base pairs (A-T and G-C) are held by hydrogen bonds: 2 between A-T, 3 between G-C.",
+      "topic": "biology",
+      "difficulty": "medium"
+    },
+    {
+      "id": 41,
+      "question": "What is the atomic number of an element?",
+      "options": [
+        "Number of neutrons",
+        "Number of protons",
+        "Mass number",
+        "Electrons in outer shell"
+      ],
+      "correct_answer": 1,
+      "explanation": "The atomic number equals the number of protons in the nucleus, uniquely identifying the element.",
+      "topic": "chemistry",
+      "difficulty": "medium"
+    },
+    {
+      "id": 42,
+      "question": "What type of bond involves sharing of electron pairs?",
+      "options": [
+        "Ionic bond",
+        "Covalent bond",
+        "Metallic bond",
+        "Hydrogen bond"
+      ],
+      "correct_answer": 1,
+      "explanation": "A covalent bond is formed when two atoms share one or more electron pairs, typical between non-metals.",
+      "topic": "chemistry",
+      "difficulty": "medium"
+    },
+    {
+      "id": 43,
+      "question": "In ionic bonding, electrons are...",
+      "options": [
+        "Shared equally",
+        "Transferred from metal to non-metal",
+        "Lost to environment",
+        "Shared unequally"
+      ],
+      "correct_answer": 1,
+      "explanation": "In ionic bonding, electrons transfer from a metal (forming a cation) to a non-metal (forming an anion).",
+      "topic": "chemistry",
+      "difficulty": "medium"
+    },
+    {
+      "id": 44,
+      "question": "What is the pH of a neutral solution at 25°C?",
+      "options": [
+        "0",
+        "7",
+        "14",
+        "1"
+      ],
+      "correct_answer": 1,
+      "explanation": "A neutral solution has equal H+ and OH- concentrations, corresponding to pH 7 at 25°C.",
+      "topic": "chemistry",
+      "difficulty": "medium"
+    },
+    {
+      "id": 45,
+      "question": "Which is a strong acid?",
+      "options": [
+        "Ethanoic acid",
+        "Carbonic acid",
+        "Hydrochloric acid",
+        "Citric acid"
+      ],
+      "correct_answer": 2,
+      "explanation": "HCl is a strong acid that completely dissociates in water. Ethanoic and carbonic acids are weak acids.",
+      "topic": "chemistry",
+      "difficulty": "medium"
+    },
+    {
+      "id": 46,
+      "question": "What is Avogadro's number?",
+      "options": [
+        "6.02×10^22",
+        "6.02×10^23",
+        "3.01×10^23",
+        "1.66×10^-24"
+      ],
+      "correct_answer": 1,
+      "explanation": "Avogadro's number (6.02×10^23) is the number of particles in one mole of a substance.",
+      "topic": "chemistry",
+      "difficulty": "medium"
+    },
+    {
+      "id": 47,
+      "question": "What is the molar mass of water (H2O)?",
+      "options": [
+        "16 g/mol",
+        "18 g/mol",
+        "20 g/mol",
+        "34 g/mol"
+      ],
+      "correct_answer": 1,
+      "explanation": "H2O: 2×1 + 16 = 18 g/mol.",
+      "topic": "chemistry",
+      "difficulty": "medium"
+    },
+    {
+      "id": 48,
+      "question": "What is an isotope?",
+      "options": [
+        "Atom with different proton count",
+        "Atom of same element with different neutron count",
+        "Ion with extra electrons",
+        "Molecule with same formula different structure"
+      ],
+      "correct_answer": 1,
+      "explanation": "Isotopes are atoms of the same element (same protons) but with different numbers of neutrons.",
+      "topic": "chemistry",
+      "difficulty": "medium"
+    },
+    {
+      "id": 49,
+      "question": "What happens in an exothermic reaction?",
+      "options": [
+        "Energy absorbed from surroundings",
+        "Energy released to surroundings",
+        "No energy change",
+        "Only light released"
+      ],
+      "correct_answer": 1,
+      "explanation": "In exothermic reactions, energy is released to surroundings (usually as heat). Products have lower energy than reactants.",
+      "topic": "chemistry",
+      "difficulty": "medium"
+    },
+    {
+      "id": 50,
+      "question": "What does Le Chatelier's principle state?",
+      "options": [
+        "Reactions always go to completion",
+        "Equilibrium shifts to minimise any imposed disturbance",
+        "Temperature never affects equilibrium",
+        "Catalysts shift equilibrium right"
+      ],
+      "correct_answer": 1,
+      "explanation": "Le Chatelier's principle: a system at equilibrium shifts to counteract any imposed change in conditions.",
+      "topic": "chemistry",
+      "difficulty": "medium"
+    },
+    {
+      "id": 51,
+      "question": "What is the oxidation state of oxygen in most compounds?",
+      "options": [
+        "2",
+        "-2",
+        "0",
+        "-1"
+      ],
+      "correct_answer": 1,
+      "explanation": "Oxygen is -2 in most compounds. Exceptions: peroxides (-1) and with fluorine (+2).",
+      "topic": "chemistry",
+      "difficulty": "medium"
+    },
+    {
+      "id": 52,
+      "question": "What is molarity?",
+      "options": [
+        "Mass of solute per litre",
+        "Moles of solute per litre of solution",
+        "Moles per kg of solvent",
+        "Grams per 100 mL"
+      ],
+      "correct_answer": 1,
+      "explanation": "Molarity = moles of solute / litres of solution (mol/L or mol/dm3).",
+      "topic": "chemistry",
+      "difficulty": "medium"
+    },
+    {
+      "id": 53,
+      "question": "Which gas law states P and V are inversely proportional at constant T?",
+      "options": [
+        "Charles's Law",
+        "Gay-Lussac's Law",
+        "Boyle's Law",
+        "Avogadro's Law"
+      ],
+      "correct_answer": 2,
+      "explanation": "Boyle's Law: P1V1 = P2V2 at constant temperature and fixed amount of gas.",
+      "topic": "chemistry",
+      "difficulty": "medium"
+    },
+    {
+      "id": 54,
+      "question": "What is electronegativity?",
+      "options": [
+        "Ability to attract electrons in a covalent bond",
+        "Number of electrons an atom loses",
+        "Ionisation energy",
+        "Electron affinity"
+      ],
+      "correct_answer": 0,
+      "explanation": "Electronegativity is the tendency of an atom to attract shared electrons toward itself in a covalent bond.",
+      "topic": "chemistry",
+      "difficulty": "medium"
+    },
+    {
+      "id": 55,
+      "question": "What is an aldehyde functional group?",
+      "options": [
+        "R-CO-R",
+        "R-CHO",
+        "R-OH",
+        "R-COOH"
+      ],
+      "correct_answer": 1,
+      "explanation": "An aldehyde has a carbonyl group (C=O) at the end of a chain: R-CHO. It can be oxidised to a carboxylic acid.",
+      "topic": "chemistry",
+      "difficulty": "medium"
+    },
+    {
+      "id": 56,
+      "question": "What is saponification?",
+      "options": [
+        "Esterification with acid",
+        "Hydrolysis of ester with base to form soap",
+        "Combustion of alkanes",
+        "Polymerisation of alkenes"
+      ],
+      "correct_answer": 1,
+      "explanation": "Saponification is base-catalysed hydrolysis of an ester (fat/triglyceride) producing glycerol and a carboxylate salt (soap).",
+      "topic": "chemistry",
+      "difficulty": "medium"
+    },
+    {
+      "id": 57,
+      "question": "What is a buffer solution?",
+      "options": [
+        "A solution conducting electricity",
+        "A solution resisting pH changes on addition of small amounts of acid or base",
+        "A saturated salt solution",
+        "A highly alkaline solution"
+      ],
+      "correct_answer": 1,
+      "explanation": "A buffer contains a weak acid and its conjugate base (or vice versa), resisting pH changes.",
+      "topic": "chemistry",
+      "difficulty": "medium"
+    },
+    {
+      "id": 58,
+      "question": "What is the rate-determining step?",
+      "options": [
+        "Fastest step",
+        "Slowest step in a mechanism",
+        "First step",
+        "Exothermic step"
+      ],
+      "correct_answer": 1,
+      "explanation": "The rate-determining step is the slowest step in a multi-step mechanism, controlling the overall reaction rate.",
+      "topic": "chemistry",
+      "difficulty": "medium"
+    },
+    {
+      "id": 59,
+      "question": "What is Hess's Law?",
+      "options": [
+        "Enthalpy depends on path",
+        "Total enthalpy change is the same regardless of route",
+        "Entropy always increases",
+        "Enthalpy and entropy are equal at equilibrium"
+      ],
+      "correct_answer": 1,
+      "explanation": "Hess's Law: total enthalpy change of a reaction is path-independent because enthalpy is a state function.",
+      "topic": "chemistry",
+      "difficulty": "medium"
+    },
+    {
+      "id": 60,
+      "question": "What are the products of complete hydrocarbon combustion?",
+      "options": [
+        "CO and H2O",
+        "CO2 and H2O",
+        "CO2 and H2",
+        "C and H2O"
+      ],
+      "correct_answer": 1,
+      "explanation": "Complete combustion of a hydrocarbon in excess oxygen produces CO2 and H2O only.",
+      "topic": "chemistry",
+      "difficulty": "medium"
+    },
+    {
+      "id": 61,
+      "question": "What is a nucleophile?",
+      "options": [
+        "Electron-pair acceptor",
+        "Electron-pair donor attacking electron-poor centres",
+        "Positively charged species",
+        "A free radical"
+      ],
+      "correct_answer": 1,
+      "explanation": "A nucleophile is an electron-pair donor that attacks electrophilic (electron-deficient) centres. Examples: OH-, CN-, NH3.",
+      "topic": "chemistry",
+      "difficulty": "medium"
+    },
+    {
+      "id": 62,
+      "question": "What does a catalyst do?",
+      "options": [
+        "Increases activation energy",
+        "Lowers activation energy without being consumed",
+        "Changes equilibrium position",
+        "Increases enthalpy change"
+      ],
+      "correct_answer": 1,
+      "explanation": "A catalyst lowers activation energy by providing an alternative reaction pathway, increasing rate without being consumed.",
+      "topic": "chemistry",
+      "difficulty": "medium"
+    },
+    {
+      "id": 63,
+      "question": "Which intermolecular force gives water its high boiling point?",
+      "options": [
+        "London dispersion forces",
+        "Dipole-dipole interactions",
+        "Hydrogen bonding",
+        "Ionic interactions"
+      ],
+      "correct_answer": 2,
+      "explanation": "Water has an unusually high boiling point due to strong O-H···O hydrogen bonds between molecules.",
+      "topic": "chemistry",
+      "difficulty": "medium"
+    },
+    {
+      "id": 64,
+      "question": "What is the oxidation number of S in H2SO4?",
+      "options": [
+        "2",
+        "+4",
+        "+6",
+        "-2"
+      ],
+      "correct_answer": 2,
+      "explanation": "In H2SO4: H=+1, O=-2. So 2(+1)+S+4(-2)=0 → S=+6.",
+      "topic": "chemistry",
+      "difficulty": "medium"
+    },
+    {
+      "id": 65,
+      "question": "What is a zwitterion?",
+      "options": [
+        "A molecule with no charges",
+        "A molecule with both positive and negative charges simultaneously",
+        "A molecule with two positive charges",
+        "An anion"
+      ],
+      "correct_answer": 1,
+      "explanation": "A zwitterion carries both positive and negative charges simultaneously but has no net charge. Amino acids at their isoelectric point are zwitterions.",
+      "topic": "chemistry",
+      "difficulty": "medium"
+    },
+    {
+      "id": 66,
+      "question": "Which reaction produces an ester from alcohol and carboxylic acid?",
+      "options": [
+        "Hydrolysis",
+        "Esterification (condensation)",
+        "Elimination",
+        "Oxidation"
+      ],
+      "correct_answer": 1,
+      "explanation": "Esterification: R-OH + R-COOH → R-COO-R' + H2O. It is a reversible condensation reaction.",
+      "topic": "chemistry",
+      "difficulty": "medium"
+    },
+    {
+      "id": 67,
+      "question": "What characterises a Lewis acid?",
+      "options": [
+        "Proton donor",
+        "Electron-pair acceptor",
+        "Hydroxide donor",
+        "Proton acceptor"
+      ],
+      "correct_answer": 1,
+      "explanation": "A Lewis acid accepts an electron pair from a Lewis base to form a coordinate covalent bond.",
+      "topic": "chemistry",
+      "difficulty": "medium"
+    },
+    {
+      "id": 68,
+      "question": "What is the half-life of a first-order reaction?",
+      "options": [
+        "Increases over time",
+        "Depends on initial concentration",
+        "Constant, independent of concentration",
+        "Always 100 seconds"
+      ],
+      "correct_answer": 2,
+      "explanation": "For a first-order reaction, t1/2 = ln2/k — constant and independent of initial concentration.",
+      "topic": "chemistry",
+      "difficulty": "medium"
+    },
+    {
+      "id": 69,
+      "question": "What is a redox reaction?",
+      "options": [
+        "Only reduction",
+        "Simultaneous oxidation and reduction",
+        "Only acid-base chemistry",
+        "Reaction at constant temperature"
+      ],
+      "correct_answer": 1,
+      "explanation": "A redox reaction involves both oxidation (loss of electrons) and reduction (gain of electrons) simultaneously.",
+      "topic": "chemistry",
+      "difficulty": "medium"
+    },
+    {
+      "id": 70,
+      "question": "What is VSEPR theory used for?",
+      "options": [
+        "Predicting reaction rates",
+        "Predicting molecular shape from electron pair repulsion",
+        "Calculating enthalpy",
+        "Determining oxidation states"
+      ],
+      "correct_answer": 1,
+      "explanation": "VSEPR predicts molecular geometry based on electron pairs repelling each other to minimise repulsion.",
+      "topic": "chemistry",
+      "difficulty": "medium"
+    },
+    {
+      "id": 71,
+      "question": "What shape does a molecule with 4 bonding pairs and no lone pairs adopt?",
+      "options": [
+        "Trigonal planar",
+        "Linear",
+        "Tetrahedral",
+        "Octahedral"
+      ],
+      "correct_answer": 2,
+      "explanation": "4 bonding pairs, no lone pairs → tetrahedral geometry (~109.5°), as in CH4.",
+      "topic": "chemistry",
+      "difficulty": "medium"
+    },
+    {
+      "id": 72,
+      "question": "What is the formula mass of NaCl?",
+      "options": [
+        "23 g/mol",
+        "35.5 g/mol",
+        "58.5 g/mol",
+        "46 g/mol"
+      ],
+      "correct_answer": 2,
+      "explanation": "NaCl: Na=23 + Cl=35.5 = 58.5 g/mol.",
+      "topic": "chemistry",
+      "difficulty": "medium"
+    },
+    {
+      "id": 73,
+      "question": "What are enantiomers?",
+      "options": [
+        "Isomers with different connectivity",
+        "Non-superimposable mirror image stereoisomers",
+        "Isomers differing in ring vs chain",
+        "Geometric isomers"
+      ],
+      "correct_answer": 1,
+      "explanation": "Enantiomers are non-superimposable mirror images. They rotate plane-polarised light in opposite directions.",
+      "topic": "chemistry",
+      "difficulty": "medium"
+    },
+    {
+      "id": 74,
+      "question": "What is the general formula for alkanes?",
+      "options": [
+        "CnH2n",
+        "CnH2n+2",
+        "CnH2n-2",
+        "CnHn"
+      ],
+      "correct_answer": 1,
+      "explanation": "Alkanes are saturated hydrocarbons: CnH2n+2. Example: methane CH4 (n=1), ethane C2H6 (n=2).",
+      "topic": "chemistry",
+      "difficulty": "medium"
+    },
+    {
+      "id": 75,
+      "question": "What is the hybridisation of carbon in ethene (C2H4)?",
+      "options": [
+        "sp3",
+        "sp2",
+        "sp",
+        "sp3d"
+      ],
+      "correct_answer": 1,
+      "explanation": "Each carbon in ethene is sp2 hybridised, with 3 sigma bonds and 1 unhybridised p orbital forming the pi bond.",
+      "topic": "chemistry",
+      "difficulty": "medium"
+    },
+    {
+      "id": 76,
+      "question": "What does ΔG < 0 indicate?",
+      "options": [
+        "Non-spontaneous reaction",
+        "Spontaneous reaction",
+        "Reaction at equilibrium",
+        "Endothermic reaction"
+      ],
+      "correct_answer": 1,
+      "explanation": "A negative Gibbs free energy (ΔG < 0) indicates a spontaneous reaction under given conditions. ΔG = ΔH - TΔS.",
+      "topic": "chemistry",
+      "difficulty": "medium"
+    },
+    {
+      "id": 77,
+      "question": "What is the conjugate base of H2CO3?",
+      "options": [
+        "CO3^2-",
+        "HCO3-",
+        "H3CO3+",
+        "H2O"
+      ],
+      "correct_answer": 1,
+      "explanation": "H2CO3 donates a proton to form HCO3- (bicarbonate), its conjugate base.",
+      "topic": "chemistry",
+      "difficulty": "medium"
+    },
+    {
+      "id": 78,
+      "question": "What is Faraday's constant?",
+      "options": [
+        "Charge of one electron",
+        "Charge of one mole of electrons (~96500 C/mol)",
+        "Molar volume of a gas",
+        "Avogadro's number in coulombs"
+      ],
+      "correct_answer": 1,
+      "explanation": "Faraday's constant F ≈ 96485 C/mol is the charge carried by one mole of electrons.",
+      "topic": "chemistry",
+      "difficulty": "medium"
+    },
+    {
+      "id": 79,
+      "question": "What is the Kc expression for aA + bB ⇌ cC + dD?",
+      "options": [
+        "Kc=[C][D]/[A][B]",
+        "Kc=[C]^c[D]^d/[A]^a[B]^b",
+        "Kc=[A]^a[B]^b/[C]^c[D]^d",
+        "Kc=[C+D]/[A+B]"
+      ],
+      "correct_answer": 1,
+      "explanation": "Kc = [products]^coeff / [reactants]^coeff = [C]^c[D]^d / [A]^a[B]^b.",
+      "topic": "chemistry",
+      "difficulty": "medium"
+    },
+    {
+      "id": 80,
+      "question": "What is fractional distillation used for?",
+      "options": [
+        "Separating insoluble solids",
+        "Separating liquid mixtures with different boiling points",
+        "Purifying solids",
+        "Measuring molecular mass"
+      ],
+      "correct_answer": 1,
+      "explanation": "Fractional distillation separates liquid mixtures by exploiting boiling point differences, e.g. crude oil refining.",
+      "topic": "chemistry",
+      "difficulty": "medium"
+    },
+    {
+      "id": 81,
+      "question": "What is Newton's second law?",
+      "options": [
+        "Object stays at rest unless acted on",
+        "F = ma",
+        "For every action there is an equal and opposite reaction",
+        "Work = force × distance"
+      ],
+      "correct_answer": 1,
+      "explanation": "Newton's second law: F = ma. Net force equals mass times acceleration.",
+      "topic": "physics",
+      "difficulty": "medium"
+    },
+    {
+      "id": 82,
+      "question": "What is Ohm's Law?",
+      "options": [
+        "P = IV",
+        "V = IR",
+        "E = mc²",
+        "F = qvB"
+      ],
+      "correct_answer": 1,
+      "explanation": "Ohm's Law: V = IR. Voltage across a conductor equals current times resistance (at constant temperature).",
+      "topic": "physics",
+      "difficulty": "medium"
+    },
+    {
+      "id": 83,
+      "question": "What is the kinetic energy formula?",
+      "options": [
+        "KE = mgh",
+        "KE = ½mv²",
+        "KE = Fd",
+        "KE = P/t"
+      ],
+      "correct_answer": 1,
+      "explanation": "Kinetic energy KE = ½mv², where m is mass and v is speed.",
+      "topic": "physics",
+      "difficulty": "medium"
+    },
+    {
+      "id": 84,
+      "question": "What is the gravitational potential energy formula near Earth's surface?",
+      "options": [
+        "GPE = ½mv²",
+        "GPE = mgh",
+        "GPE = Fd",
+        "GPE = mc²"
+      ],
+      "correct_answer": 1,
+      "explanation": "GPE = mgh, where m is mass, g is gravitational acceleration (9.81 m/s²), and h is height.",
+      "topic": "physics",
+      "difficulty": "medium"
+    },
+    {
+      "id": 85,
+      "question": "What is frequency of a wave?",
+      "options": [
+        "Distance between crests",
+        "Number of complete waves per second",
+        "Wave speed",
+        "Maximum displacement from equilibrium"
+      ],
+      "correct_answer": 1,
+      "explanation": "Frequency (f) is the number of complete wave cycles passing a point per second, measured in Hz.",
+      "topic": "physics",
+      "difficulty": "medium"
+    },
+    {
+      "id": 86,
+      "question": "What is the wave equation?",
+      "options": [
+        "v = fλ",
+        "v = f/λ",
+        "v = λ/f",
+        "f = vλ"
+      ],
+      "correct_answer": 0,
+      "explanation": "Wave speed v = frequency f × wavelength λ. Applies to all waves.",
+      "topic": "physics",
+      "difficulty": "medium"
+    },
+    {
+      "id": 87,
+      "question": "What is the Doppler effect?",
+      "options": [
+        "Bending of waves around obstacles",
+        "Change in observed frequency due to relative motion between source and observer",
+        "Interference of two waves",
+        "Reflection of sound"
+      ],
+      "correct_answer": 1,
+      "explanation": "Doppler effect: observed frequency changes when source and observer move relative to each other.",
+      "topic": "physics",
+      "difficulty": "medium"
+    },
+    {
+      "id": 88,
+      "question": "What is the unit of pressure?",
+      "options": [
+        "Newton (N)",
+        "Pascal (Pa)",
+        "Joule (J)",
+        "Watt (W)"
+      ],
+      "correct_answer": 1,
+      "explanation": "Pressure is measured in Pascals (Pa). 1 Pa = 1 N/m². Pressure = Force/Area.",
+      "topic": "physics",
+      "difficulty": "medium"
+    },
+    {
+      "id": 89,
+      "question": "What is Archimedes' principle?",
+      "options": [
+        "Pressure increases with depth",
+        "Buoyant force = weight of fluid displaced",
+        "Fluids exert equal pressure in all directions",
+        "Objects float when denser than fluid"
+      ],
+      "correct_answer": 1,
+      "explanation": "Archimedes' principle: a body immersed in fluid experiences an upward force equal to the weight of fluid displaced.",
+      "topic": "physics",
+      "difficulty": "medium"
+    },
+    {
+      "id": 90,
+      "question": "What is the formula for power?",
+      "options": [
+        "P = F/v",
+        "P = W/t",
+        "P = mv",
+        "P = Fd"
+      ],
+      "correct_answer": 1,
+      "explanation": "Power P = Work/Time (Watts). Also P = Fv and P = IV.",
+      "topic": "physics",
+      "difficulty": "medium"
+    },
+    {
+      "id": 91,
+      "question": "In a series circuit, current...",
+      "options": [
+        "Divides proportionally to resistance",
+        "Is the same through all components",
+        "Is zero through resistors",
+        "Increases through each component"
+      ],
+      "correct_answer": 1,
+      "explanation": "In a series circuit, the same current flows through all components as there is only one path.",
+      "topic": "physics",
+      "difficulty": "medium"
+    },
+    {
+      "id": 92,
+      "question": "In a parallel circuit, voltage across branches is...",
+      "options": [
+        "Divided proportionally",
+        "The same across all branches",
+        "Additive across branches",
+        "Zero across each branch"
+      ],
+      "correct_answer": 1,
+      "explanation": "In a parallel circuit, voltage across each branch equals the supply voltage.",
+      "topic": "physics",
+      "difficulty": "medium"
+    },
+    {
+      "id": 93,
+      "question": "What is electromagnetic induction?",
+      "options": [
+        "Force on current-carrying wire in magnetic field",
+        "Generation of EMF by changing magnetic flux",
+        "Alignment of magnetic domains",
+        "Flow of current in a conductor"
+      ],
+      "correct_answer": 1,
+      "explanation": "Electromagnetic induction (Faraday's Law): an EMF is generated in a conductor by a changing magnetic flux.",
+      "topic": "physics",
+      "difficulty": "medium"
+    },
+    {
+      "id": 94,
+      "question": "What is the speed of light in vacuum?",
+      "options": [
+        "3×10^6 m/s",
+        "3×10^8 m/s",
+        "3×10^10 m/s",
+        "3×10^5 m/s"
+      ],
+      "correct_answer": 1,
+      "explanation": "Speed of light c ≈ 3×10^8 m/s (299,792,458 m/s exactly). The cosmic speed limit.",
+      "topic": "physics",
+      "difficulty": "medium"
+    },
+    {
+      "id": 95,
+      "question": "What is the photoelectric effect?",
+      "options": [
+        "Emission of light by excited atoms",
+        "Emission of electrons from metal surface when illuminated above threshold frequency",
+        "Refraction of light by metals",
+        "Reflection from metallic surfaces"
+      ],
+      "correct_answer": 1,
+      "explanation": "The photoelectric effect: electrons are emitted from a metal when light above a threshold frequency strikes it. Evidence for the photon model of light.",
+      "topic": "physics",
+      "difficulty": "medium"
+    },
+    {
+      "id": 96,
+      "question": "What does E = hf represent?",
+      "options": [
+        "Einstein's mass-energy equivalence",
+        "Planck's equation: photon energy = Planck's constant × frequency",
+        "Kinetic energy of electron",
+        "Potential energy of photon"
+      ],
+      "correct_answer": 1,
+      "explanation": "E = hf: energy of a photon equals Planck's constant (h = 6.63×10⁻³⁴ J·s) times frequency.",
+      "topic": "physics",
+      "difficulty": "medium"
+    },
+    {
+      "id": 97,
+      "question": "What is radioactive decay?",
+      "options": [
+        "Emission of electrons only",
+        "Spontaneous disintegration of unstable nucleus emitting radiation",
+        "A chemical reaction",
+        "Absorption of radiation by nucleus"
+      ],
+      "correct_answer": 1,
+      "explanation": "Radioactive decay is the spontaneous disintegration of an unstable nucleus, releasing alpha, beta, or gamma radiation.",
+      "topic": "physics",
+      "difficulty": "medium"
+    },
+    {
+      "id": 98,
+      "question": "What is emitted in alpha decay?",
+      "options": [
+        "Electron and antineutrino",
+        "Helium-4 nucleus (2p + 2n)",
+        "High-energy photon",
+        "Positron"
+      ],
+      "correct_answer": 1,
+      "explanation": "Alpha particles are helium-4 nuclei (2 protons + 2 neutrons). Alpha decay reduces atomic number by 2, mass number by 4.",
+      "topic": "physics",
+      "difficulty": "medium"
+    },
+    {
+      "id": 99,
+      "question": "What is the half-life of a radioactive isotope?",
+      "options": [
+        "Time for all atoms to decay",
+        "Time for half the atoms in a sample to decay",
+        "Rate of decay per second",
+        "Energy released per decay"
+      ],
+      "correct_answer": 1,
+      "explanation": "Half-life: the time for half the radioactive nuclei to decay. Constant for a given isotope, independent of sample size.",
+      "topic": "physics",
+      "difficulty": "medium"
+    },
+    {
+      "id": 100,
+      "question": "What law governs refraction of light at an interface?",
+      "options": [
+        "Snell's Law",
+        "Boyle's Law",
+        "Hooke's Law",
+        "Coulomb's Law"
+      ],
+      "correct_answer": 0,
+      "explanation": "Snell's Law: n1·sinθ1 = n2·sinθ2. Describes how light bends at the boundary between two media.",
+      "topic": "physics",
+      "difficulty": "medium"
+    },
+    {
+      "id": 101,
+      "question": "What is total internal reflection?",
+      "options": [
+        "Reflection from external surface",
+        "Complete reflection at interface when angle exceeds critical angle",
+        "Absorption of all light",
+        "Diffraction through a slit"
+      ],
+      "correct_answer": 1,
+      "explanation": "Total internal reflection occurs when light hits a less dense medium at an angle greater than the critical angle.",
+      "topic": "physics",
+      "difficulty": "medium"
+    },
+    {
+      "id": 102,
+      "question": "What is the relationship between pressure and depth in a fluid?",
+      "options": [
+        "P = ρg",
+        "P = ρgh",
+        "P = mgh",
+        "P = ρg/h"
+      ],
+      "correct_answer": 1,
+      "explanation": "Pressure at depth h: P = ρgh, where ρ is fluid density and g is gravitational acceleration.",
+      "topic": "physics",
+      "difficulty": "medium"
+    },
+    {
+      "id": 103,
+      "question": "What is the first law of thermodynamics?",
+      "options": [
+        "Heat flows from hot to cold",
+        "ΔU = Q - W (energy is conserved)",
+        "Entropy always increases",
+        "Absolute zero cannot be reached"
+      ],
+      "correct_answer": 1,
+      "explanation": "First law of thermodynamics: ΔU = Q - W. Internal energy change equals heat added minus work done by the system.",
+      "topic": "physics",
+      "difficulty": "medium"
+    },
+    {
+      "id": 104,
+      "question": "What is Coulomb's Law?",
+      "options": [
+        "F = ma",
+        "F = kq1q2/r²",
+        "F = GMm/r²",
+        "F = qvB"
+      ],
+      "correct_answer": 1,
+      "explanation": "Coulomb's Law: F = kq1q2/r², where k=9×10⁹ N·m²/C². Electrostatic force between two charges.",
+      "topic": "physics",
+      "difficulty": "medium"
+    },
+    {
+      "id": 105,
+      "question": "What is centripetal acceleration?",
+      "options": [
+        "Tangential acceleration",
+        "Acceleration toward centre of circular motion",
+        "Acceleration away from centre",
+        "Constant acceleration in one direction"
+      ],
+      "correct_answer": 1,
+      "explanation": "Centripetal acceleration a = v²/r, directed toward the centre of circular motion.",
+      "topic": "physics",
+      "difficulty": "medium"
+    },
+    {
+      "id": 106,
+      "question": "What is momentum?",
+      "options": [
+        "p = mv",
+        "p = ½mv²",
+        "p = Ft",
+        "p = ma"
+      ],
+      "correct_answer": 0,
+      "explanation": "Momentum p = mv (mass × velocity). Vector quantity with units kg·m/s.",
+      "topic": "physics",
+      "difficulty": "medium"
+    },
+    {
+      "id": 107,
+      "question": "What type of quantity is velocity?",
+      "options": [
+        "Scalar",
+        "Vector",
+        "Dimensionless",
+        "Derived scalar"
+      ],
+      "correct_answer": 1,
+      "explanation": "Velocity is a vector — it has both magnitude (speed) and direction.",
+      "topic": "physics",
+      "difficulty": "medium"
+    },
+    {
+      "id": 108,
+      "question": "What is terminal velocity?",
+      "options": [
+        "Initial velocity of falling object",
+        "Constant velocity when drag equals gravity",
+        "Maximum velocity in circular motion",
+        "Velocity when object stops"
+      ],
+      "correct_answer": 1,
+      "explanation": "Terminal velocity is reached when upward drag force equals downward gravitational force — zero net force, zero acceleration.",
+      "topic": "physics",
+      "difficulty": "medium"
+    },
+    {
+      "id": 109,
+      "question": "Which electromagnetic waves have the highest frequency?",
+      "options": [
+        "Radio waves",
+        "Infrared",
+        "Visible light",
+        "Gamma rays"
+      ],
+      "correct_answer": 3,
+      "explanation": "Gamma rays have the highest frequency (and energy) in the electromagnetic spectrum.",
+      "topic": "physics",
+      "difficulty": "medium"
+    },
+    {
+      "id": 110,
+      "question": "What is the de Broglie wavelength?",
+      "options": [
+        "λ = h/mv",
+        "λ = hf",
+        "λ = c/f",
+        "λ = hv/m"
+      ],
+      "correct_answer": 0,
+      "explanation": "De Broglie wavelength λ = h/p = h/(mv). Describes the wave-like nature of matter.",
+      "topic": "physics",
+      "difficulty": "medium"
+    },
+    {
+      "id": 111,
+      "question": "What is the derivative of x³?",
+      "options": [
+        "x²",
+        "3x²",
+        "3x",
+        "x⁴/4"
+      ],
+      "correct_answer": 1,
+      "explanation": "Power rule: d/dx(xⁿ) = nxⁿ⁻¹. So d/dx(x³) = 3x².",
+      "topic": "maths",
+      "difficulty": "medium"
+    },
+    {
+      "id": 112,
+      "question": "What is ∫2x dx?",
+      "options": [
+        "2",
+        "x² + C",
+        "2x² + C",
+        "x + C"
+      ],
+      "correct_answer": 1,
+      "explanation": "∫2x dx = x² + C. Power rule for integration: ∫xⁿ dx = xⁿ⁺¹/(n+1) + C.",
+      "topic": "maths",
+      "difficulty": "medium"
+    },
+    {
+      "id": 113,
+      "question": "What is the quadratic formula for ax² + bx + c = 0?",
+      "options": [
+        "x = -b ± √(b²-4ac)/a",
+        "x = [-b ± √(b²-4ac)]/2a",
+        "x = b ± √(b²+4ac)/2a",
+        "x = -b/2a"
+      ],
+      "correct_answer": 1,
+      "explanation": "Quadratic formula: x = [-b ± √(b²-4ac)] / 2a. The discriminant b²-4ac determines the nature of roots.",
+      "topic": "maths",
+      "difficulty": "medium"
+    },
+    {
+      "id": 114,
+      "question": "What is log₁₀(1000)?",
+      "options": [
+        "10",
+        "2",
+        "3",
+        "4"
+      ],
+      "correct_answer": 2,
+      "explanation": "log₁₀(1000) = log₁₀(10³) = 3.",
+      "topic": "maths",
+      "difficulty": "medium"
+    },
+    {
+      "id": 115,
+      "question": "What is sin(90°)?",
+      "options": [
+        "0",
+        "1",
+        "-1",
+        "√2/2"
+      ],
+      "correct_answer": 1,
+      "explanation": "sin(90°) = 1. Key values: sin(0°)=0, sin(30°)=0.5, sin(60°)=√3/2, sin(90°)=1.",
+      "topic": "maths",
+      "difficulty": "medium"
+    },
+    {
+      "id": 116,
+      "question": "What is cos(0°)?",
+      "options": [
+        "0",
+        "1",
+        "-1",
+        "0.5"
+      ],
+      "correct_answer": 1,
+      "explanation": "cos(0°) = 1. Key: cos(60°)=0.5, cos(90°)=0, cos(180°)=-1.",
+      "topic": "maths",
+      "difficulty": "medium"
+    },
+    {
+      "id": 117,
+      "question": "What is the Pythagorean theorem?",
+      "options": [
+        "a + b = c",
+        "a² + b² = c²",
+        "a² - b² = c²",
+        "2a + 2b = c"
+      ],
+      "correct_answer": 1,
+      "explanation": "a² + b² = c² for a right triangle, where c is the hypotenuse.",
+      "topic": "maths",
+      "difficulty": "medium"
+    },
+    {
+      "id": 118,
+      "question": "What is the area of a circle with radius r?",
+      "options": [
+        "2πr",
+        "πr²",
+        "πd",
+        "4πr²"
+      ],
+      "correct_answer": 1,
+      "explanation": "Area of circle = πr². Circumference = 2πr.",
+      "topic": "maths",
+      "difficulty": "medium"
+    },
+    {
+      "id": 119,
+      "question": "What is the sum of interior angles of a triangle?",
+      "options": [
+        "90°",
+        "180°",
+        "270°",
+        "360°"
+      ],
+      "correct_answer": 1,
+      "explanation": "Sum of interior angles of any triangle = 180°.",
+      "topic": "maths",
+      "difficulty": "medium"
+    },
+    {
+      "id": 120,
+      "question": "What is the derivative of sin(x)?",
+      "options": [
+        "cos(x)",
+        "-cos(x)",
+        "sin(x)",
+        "-sin(x)"
+      ],
+      "correct_answer": 0,
+      "explanation": "d/dx(sin x) = cos x. Also: d/dx(cos x) = -sin x.",
+      "topic": "maths",
+      "difficulty": "medium"
+    },
+    {
+      "id": 121,
+      "question": "What is the volume of a sphere?",
+      "options": [
+        "4πr²",
+        "(4/3)πr³",
+        "πr²h",
+        "(2/3)πr³"
+      ],
+      "correct_answer": 1,
+      "explanation": "Volume of sphere = (4/3)πr³.",
+      "topic": "maths",
+      "difficulty": "medium"
+    },
+    {
+      "id": 122,
+      "question": "What is the geometric mean of 4 and 9?",
+      "options": [
+        "6.5",
+        "6",
+        "5",
+        "7"
+      ],
+      "correct_answer": 1,
+      "explanation": "Geometric mean = √(4×9) = √36 = 6.",
+      "topic": "maths",
+      "difficulty": "medium"
+    },
+    {
+      "id": 123,
+      "question": "Solve for x: 2x + 5 = 13",
+      "options": [
+        "3",
+        "4",
+        "6",
+        "8"
+      ],
+      "correct_answer": 1,
+      "explanation": "2x + 5 = 13 → 2x = 8 → x = 4.",
+      "topic": "maths",
+      "difficulty": "medium"
+    },
+    {
+      "id": 124,
+      "question": "What is 3! (3 factorial)?",
+      "options": [
+        "3",
+        "6",
+        "9",
+        "12"
+      ],
+      "correct_answer": 1,
+      "explanation": "3! = 3×2×1 = 6.",
+      "topic": "maths",
+      "difficulty": "medium"
+    },
+    {
+      "id": 125,
+      "question": "What is the sum of the first n natural numbers?",
+      "options": [
+        "n²",
+        "n(n+1)/2",
+        "n(n-1)/2",
+        "2n"
+      ],
+      "correct_answer": 1,
+      "explanation": "Sum = n(n+1)/2. E.g., 1+2+3+4+5 = 15 = 5×6/2.",
+      "topic": "maths",
+      "difficulty": "medium"
+    },
+    {
+      "id": 126,
+      "question": "What is the gradient of y = 3x + 7?",
+      "options": [
+        "7",
+        "3",
+        "10",
+        "1/3"
+      ],
+      "correct_answer": 1,
+      "explanation": "In y = mx + c, m is the gradient. So gradient = 3.",
+      "topic": "maths",
+      "difficulty": "medium"
+    },
+    {
+      "id": 127,
+      "question": "What is P(two heads in a row) with a fair coin?",
+      "options": [
+        "1/2",
+        "1/4",
+        "1/3",
+        "1/8"
+      ],
+      "correct_answer": 1,
+      "explanation": "P(H)=1/2. P(HH) = 1/2 × 1/2 = 1/4.",
+      "topic": "maths",
+      "difficulty": "medium"
+    },
+    {
+      "id": 128,
+      "question": "What is (a+b)²?",
+      "options": [
+        "a² + b²",
+        "a² + ab + b²",
+        "a² + 2ab + b²",
+        "2a + 2b"
+      ],
+      "correct_answer": 2,
+      "explanation": "(a+b)² = a² + 2ab + b². A fundamental algebraic identity.",
+      "topic": "maths",
+      "difficulty": "medium"
+    },
+    {
+      "id": 129,
+      "question": "What is the area of a trapezium?",
+      "options": [
+        "(a+b)/2 × h",
+        "a×b×h",
+        "πr²",
+        "½×b×h"
+      ],
+      "correct_answer": 0,
+      "explanation": "Area of trapezium = ½(a+b)h, where a and b are the parallel sides and h is the perpendicular height.",
+      "topic": "maths",
+      "difficulty": "medium"
+    },
+    {
+      "id": 130,
+      "question": "What is the arithmetic mean of 5, 10, 15, 20, 25?",
+      "options": [
+        "10",
+        "15",
+        "20",
+        "12.5"
+      ],
+      "correct_answer": 1,
+      "explanation": "Mean = (5+10+15+20+25)/5 = 75/5 = 15.",
+      "topic": "maths",
+      "difficulty": "medium"
+    },
+    {
+      "id": 131,
+      "question": "What is the derivative of ln(x)?",
+      "options": [
+        "1/x²",
+        "ln(x)/x",
+        "1/x",
+        "x"
+      ],
+      "correct_answer": 2,
+      "explanation": "d/dx(ln x) = 1/x.",
+      "topic": "maths",
+      "difficulty": "medium"
+    },
+    {
+      "id": 132,
+      "question": "What does discriminant b²-4ac < 0 imply?",
+      "options": [
+        "Two real distinct roots",
+        "One repeated real root",
+        "Two complex (non-real) roots",
+        "Infinite solutions"
+      ],
+      "correct_answer": 2,
+      "explanation": "b²-4ac < 0: two complex (non-real) roots. =0: one repeated real root. >0: two distinct real roots.",
+      "topic": "maths",
+      "difficulty": "medium"
+    },
+    {
+      "id": 133,
+      "question": "What is |−7|?",
+      "options": [
+        "7",
+        "-7",
+        "49",
+        "√7"
+      ],
+      "correct_answer": 0,
+      "explanation": "Absolute value |−7| = 7. Distance from zero on the number line, always non-negative.",
+      "topic": "maths",
+      "difficulty": "medium"
+    },
+    {
+      "id": 134,
+      "question": "What is a prime number?",
+      "options": [
+        "Divisible by 1, 2, and itself",
+        "Greater than 1 and divisible only by 1 and itself",
+        "Any odd number",
+        "Has exactly 4 factors"
+      ],
+      "correct_answer": 1,
+      "explanation": "A prime number > 1 has exactly two factors: 1 and itself. E.g. 2, 3, 5, 7, 11...",
+      "topic": "maths",
+      "difficulty": "medium"
+    },
+    {
+      "id": 135,
+      "question": "What is the chain rule?",
+      "options": [
+        "d/dx[f(g(x))] = f'(x)+g'(x)",
+        "d/dx[f(g(x))] = f'(g(x))×g'(x)",
+        "d/dx[f(g(x))] = f(g'(x))",
+        "d/dx[f(g(x))] = f'(x)×g(x)"
+      ],
+      "correct_answer": 1,
+      "explanation": "Chain rule: d/dx[f(g(x))] = f'(g(x)) × g'(x). E.g. d/dx[sin(x²)] = cos(x²)×2x.",
+      "topic": "maths",
+      "difficulty": "medium"
+    },
+    {
+      "id": 136,
+      "question": "What is 180° in radians?",
+      "options": [
+        "π/2",
+        "π",
+        "2π",
+        "3π/2"
+      ],
+      "correct_answer": 1,
+      "explanation": "180° = π radians. 90° = π/2, 360° = 2π.",
+      "topic": "maths",
+      "difficulty": "medium"
+    },
+    {
+      "id": 137,
+      "question": "What are the roots of x² - 4x + 3 = 0?",
+      "options": [
+        "x=1 and x=3",
+        "x=2 and x=3",
+        "x=1 and x=4",
+        "x=-1 and x=-3"
+      ],
+      "correct_answer": 0,
+      "explanation": "(x-1)(x-3)=0 → x=1 or x=3.",
+      "topic": "maths",
+      "difficulty": "medium"
+    },
+    {
+      "id": 138,
+      "question": "What is the volume of a cone?",
+      "options": [
+        "πr²h",
+        "(1/3)πr²h",
+        "(4/3)πr³",
+        "2πr²h"
+      ],
+      "correct_answer": 1,
+      "explanation": "Volume of cone = (1/3)πr²h.",
+      "topic": "maths",
+      "difficulty": "medium"
+    },
+    {
+      "id": 139,
+      "question": "What is the sine rule?",
+      "options": [
+        "a/sinA = b/sinB = c/sinC",
+        "a·sinA = b·sinB",
+        "a²=b²+c²-2bc·cosA",
+        "sinA/a = sinB×b"
+      ],
+      "correct_answer": 0,
+      "explanation": "Sine rule: a/sinA = b/sinB = c/sinC. Used in non-right triangles.",
+      "topic": "maths",
+      "difficulty": "medium"
+    },
+    {
+      "id": 140,
+      "question": "What is the derivative of eˣ?",
+      "options": [
+        "xeˣ⁻¹",
+        "eˣ",
+        "xe^(x-1)",
+        "1/eˣ"
+      ],
+      "correct_answer": 1,
+      "explanation": "d/dx(eˣ) = eˣ. The exponential function is its own derivative.",
+      "topic": "maths",
+      "difficulty": "medium"
+    },
+    {
+      "id": 141,
+      "question": "All mammals are warm-blooded. A dog is a mammal. Therefore...",
+      "options": [
+        "Some dogs are warm-blooded",
+        "A dog is warm-blooded",
+        "All warm-blooded animals are mammals",
+        "Dogs are the only warm-blooded animals"
+      ],
+      "correct_answer": 1,
+      "explanation": "Classic syllogism: all mammals are warm-blooded + dog is a mammal → a dog is warm-blooded.",
+      "topic": "logical_reasoning",
+      "difficulty": "medium"
+    },
+    {
+      "id": 142,
+      "question": "If P→Q and Q is false, what can be said about P?",
+      "options": [
+        "P is true",
+        "P is false",
+        "Nothing can be determined",
+        "P implies R"
+      ],
+      "correct_answer": 1,
+      "explanation": "Contrapositive: if P→Q and ¬Q, then ¬P. If P were true, Q must be true — but Q is false, so P is false.",
+      "topic": "logical_reasoning",
+      "difficulty": "medium"
+    },
+    {
+      "id": 143,
+      "question": "A train travels 120 km in 2 hours. What is its average speed?",
+      "options": [
+        "40 km/h",
+        "60 km/h",
+        "80 km/h",
+        "50 km/h"
+      ],
+      "correct_answer": 1,
+      "explanation": "Speed = Distance/Time = 120/2 = 60 km/h.",
+      "topic": "logical_reasoning",
+      "difficulty": "medium"
+    },
+    {
+      "id": 144,
+      "question": "What number comes next: 2, 4, 8, 16, ...?",
+      "options": [
+        "18",
+        "24",
+        "32",
+        "64"
+      ],
+      "correct_answer": 2,
+      "explanation": "Geometric sequence ×2 each time: 16×2 = 32.",
+      "topic": "logical_reasoning",
+      "difficulty": "medium"
+    },
+    {
+      "id": 145,
+      "question": "A shopkeeper buys for £80 and sells for £100. Profit percentage?",
+      "options": [
+        "20%",
+        "25%",
+        "15%",
+        "30%"
+      ],
+      "correct_answer": 1,
+      "explanation": "Profit = £20. Profit% = (20/80)×100 = 25%.",
+      "topic": "logical_reasoning",
+      "difficulty": "medium"
+    },
+    {
+      "id": 146,
+      "question": "If today is Wednesday, what day will it be in 100 days?",
+      "options": [
+        "Monday",
+        "Tuesday",
+        "Friday",
+        "Thursday"
+      ],
+      "correct_answer": 2,
+      "explanation": "100 = 14×7 + 2. Wednesday + 2 days = Friday.",
+      "topic": "logical_reasoning",
+      "difficulty": "medium"
+    },
+    {
+      "id": 147,
+      "question": "3 workers take 12 days to finish a job. How long would 6 workers take?",
+      "options": [
+        "24 days",
+        "6 days",
+        "8 days",
+        "4 days"
+      ],
+      "correct_answer": 1,
+      "explanation": "Total work = 3×12 = 36 worker-days. With 6 workers: 36/6 = 6 days.",
+      "topic": "logical_reasoning",
+      "difficulty": "medium"
+    },
+    {
+      "id": 148,
+      "question": "What is the next term in: 1, 1, 2, 3, 5, 8, ...?",
+      "options": [
+        "10",
+        "11",
+        "13",
+        "15"
+      ],
+      "correct_answer": 2,
+      "explanation": "Fibonacci sequence: each term is sum of two preceding. 5+8 = 13.",
+      "topic": "logical_reasoning",
+      "difficulty": "medium"
+    },
+    {
+      "id": 149,
+      "question": "If some A are B, and all B are C, which must be true?",
+      "options": [
+        "All A are C",
+        "Some A are C",
+        "No A are C",
+        "All C are A"
+      ],
+      "correct_answer": 1,
+      "explanation": "Some A are B, and all B are C, so those A that are B must also be C → some A are C.",
+      "topic": "logical_reasoning",
+      "difficulty": "medium"
+    },
+    {
+      "id": 150,
+      "question": "A car travels 60 km at 60 km/h then 60 km at 30 km/h. Average speed?",
+      "options": [
+        "45 km/h",
+        "40 km/h",
+        "50 km/h",
+        "60 km/h"
+      ],
+      "correct_answer": 1,
+      "explanation": "Time1=1h, Time2=2h. Total=120km in 3h. Average = 40 km/h.",
+      "topic": "logical_reasoning",
+      "difficulty": "medium"
+    },
+    {
+      "id": 151,
+      "question": "A rectangle has perimeter 40 cm and length 12 cm. What is its width?",
+      "options": [
+        "8 cm",
+        "10 cm",
+        "28 cm",
+        "6 cm"
+      ],
+      "correct_answer": 0,
+      "explanation": "2(12+w)=40 → 12+w=20 → w=8 cm.",
+      "topic": "logical_reasoning",
+      "difficulty": "medium"
+    },
+    {
+      "id": 152,
+      "question": "If 5 cats catch 5 mice in 5 minutes, how long does 1 cat take to catch 1 mouse?",
+      "options": [
+        "1 minute",
+        "5 minutes",
+        "25 minutes",
+        "3 minutes"
+      ],
+      "correct_answer": 1,
+      "explanation": "Each cat catches 1 mouse in 5 minutes — the rate is independent of the total number.",
+      "topic": "logical_reasoning",
+      "difficulty": "medium"
+    },
+    {
+      "id": 153,
+      "question": "What is the missing number? 2, 5, 10, 17, 26, __",
+      "options": [
+        "35",
+        "36",
+        "37",
+        "38"
+      ],
+      "correct_answer": 2,
+      "explanation": "Differences: 3,5,7,9,11... Next difference=11. 26+11=37.",
+      "topic": "logical_reasoning",
+      "difficulty": "medium"
+    },
+    {
+      "id": 154,
+      "question": "A clock shows 3:15. What is the angle between the hour and minute hands?",
+      "options": [
+        "0°",
+        "7.5°",
+        "90°",
+        "52.5°"
+      ],
+      "correct_answer": 1,
+      "explanation": "At 3:15: minute hand at 90°. Hour hand: 90° + 15×0.5° = 97.5°. Difference = 7.5°.",
+      "topic": "logical_reasoning",
+      "difficulty": "medium"
+    },
+    {
+      "id": 155,
+      "question": "If A>B and B>C, what is definitely true?",
+      "options": [
+        "A>C",
+        "C>A",
+        "A=C",
+        "B=C"
+      ],
+      "correct_answer": 0,
+      "explanation": "Transitivity: A>B and B>C → A>C.",
+      "topic": "logical_reasoning",
+      "difficulty": "medium"
+    },
+    {
+      "id": 156,
+      "question": "A number increased by 20% then decreased by 20%. Net change?",
+      "options": [
+        "0%",
+        "4% decrease",
+        "4% increase",
+        "20% decrease"
+      ],
+      "correct_answer": 1,
+      "explanation": "100 → 120 → 96. Net = -4% (a decrease of 4%).",
+      "topic": "logical_reasoning",
+      "difficulty": "medium"
+    },
+    {
+      "id": 157,
+      "question": "What fallacy is: 'You can't trust Dr Smith on climate because he smokes'?",
+      "options": [
+        "False dichotomy",
+        "Ad hominem",
+        "Straw man",
+        "Slippery slope"
+      ],
+      "correct_answer": 1,
+      "explanation": "Ad hominem attacks the person rather than the argument. Dr Smith's smoking is irrelevant to his climate expertise.",
+      "topic": "logical_reasoning",
+      "difficulty": "medium"
+    },
+    {
+      "id": 158,
+      "question": "A barrel is 1/4 full. Adding 12 litres makes it 1/2 full. Total capacity?",
+      "options": [
+        "36 litres",
+        "48 litres",
+        "24 litres",
+        "60 litres"
+      ],
+      "correct_answer": 1,
+      "explanation": "1/2-1/4 = 1/4 of capacity = 12 L. Total = 12×4 = 48 litres.",
+      "topic": "logical_reasoning",
+      "difficulty": "medium"
+    },
+    {
+      "id": 159,
+      "question": "60% like tea, 50% like coffee, 30% like both. What % like neither?",
+      "options": [
+        "10%",
+        "20%",
+        "30%",
+        "40%"
+      ],
+      "correct_answer": 1,
+      "explanation": "P(tea or coffee) = 60+50-30 = 80%. Neither = 100-80 = 20%.",
+      "topic": "logical_reasoning",
+      "difficulty": "medium"
+    },
+    {
+      "id": 160,
+      "question": "A statement and its contrapositive are...",
+      "options": [
+        "Always opposite in truth value",
+        "Logically equivalent",
+        "Unrelated",
+        "Sometimes equivalent"
+      ],
+      "correct_answer": 1,
+      "explanation": "A statement and its contrapositive (¬Q→¬P for P→Q) are always logically equivalent.",
+      "topic": "logical_reasoning",
+      "difficulty": "medium"
+    },
+    {
+      "id": 161,
+      "question": "Which number is the odd one out: 4, 9, 16, 25, 35, 49?",
+      "options": [
+        "9",
+        "25",
+        "35",
+        "49"
+      ],
+      "correct_answer": 2,
+      "explanation": "All others are perfect squares. 35 is not (35 = 5×7).",
+      "topic": "logical_reasoning",
+      "difficulty": "medium"
+    },
+    {
+      "id": 162,
+      "question": "If 8 pumps take 6 hours to fill a tank, how long for 4 pumps?",
+      "options": [
+        "3 hours",
+        "12 hours",
+        "24 hours",
+        "8 hours"
+      ],
+      "correct_answer": 1,
+      "explanation": "Total pump-hours = 48. With 4 pumps: 48/4 = 12 hours.",
+      "topic": "logical_reasoning",
+      "difficulty": "medium"
+    },
+    {
+      "id": 163,
+      "question": "A man walks 3 km north then 4 km east. How far from start?",
+      "options": [
+        "7 km",
+        "5 km",
+        "1 km",
+        "6 km"
+      ],
+      "correct_answer": 1,
+      "explanation": "Pythagoras: √(3²+4²) = √25 = 5 km.",
+      "topic": "logical_reasoning",
+      "difficulty": "medium"
+    },
+    {
+      "id": 164,
+      "question": "John is 7th from left and 8th from right. How many people in the row?",
+      "options": [
+        "13",
+        "14",
+        "15",
+        "16"
+      ],
+      "correct_answer": 1,
+      "explanation": "Total = 7+8-1 = 14.",
+      "topic": "logical_reasoning",
+      "difficulty": "medium"
+    },
+    {
+      "id": 165,
+      "question": "In a class, 1/3 are girls. There are 12 girls. Total students?",
+      "options": [
+        "24",
+        "36",
+        "30",
+        "18"
+      ],
+      "correct_answer": 1,
+      "explanation": "1/3 × total = 12 → total = 36.",
+      "topic": "logical_reasoning",
+      "difficulty": "medium"
+    },
+    {
+      "id": 166,
+      "question": "The price rises from £25 to £30. Percentage increase?",
+      "options": [
+        "5%",
+        "10%",
+        "20%",
+        "25%"
+      ],
+      "correct_answer": 2,
+      "explanation": "% increase = (5/25)×100 = 20%.",
+      "topic": "logical_reasoning",
+      "difficulty": "medium"
+    },
+    {
+      "id": 167,
+      "question": "P→Q and P→R. What follows?",
+      "options": [
+        "Q→R",
+        "P→(Q and R)",
+        "Q and R→P",
+        "Nothing"
+      ],
+      "correct_answer": 1,
+      "explanation": "Whenever P is true, both Q and R are true. So P→(Q∧R).",
+      "topic": "logical_reasoning",
+      "difficulty": "medium"
+    },
+    {
+      "id": 168,
+      "question": "A solution is 30% alcohol. How much alcohol in 200 mL?",
+      "options": [
+        "30 mL",
+        "60 mL",
+        "90 mL",
+        "6 mL"
+      ],
+      "correct_answer": 1,
+      "explanation": "30% of 200 = 60 mL.",
+      "topic": "logical_reasoning",
+      "difficulty": "medium"
+    },
+    {
+      "id": 169,
+      "question": "A is twice B's age. In 5 years A will be 1.5× B's age. How old is B now?",
+      "options": [
+        "5",
+        "10",
+        "15",
+        "20"
+      ],
+      "correct_answer": 0,
+      "explanation": "A=2B. 2B+5=1.5(B+5) → 0.5B=2.5 → B=5.",
+      "topic": "logical_reasoning",
+      "difficulty": "medium"
+    },
+    {
+      "id": 170,
+      "question": "How many ways to choose 2 from 5 (order doesn't matter)?",
+      "options": [
+        "10",
+        "20",
+        "25",
+        "8"
+      ],
+      "correct_answer": 0,
+      "explanation": "C(5,2) = 5!/(2!×3!) = 10.",
+      "topic": "logical_reasoning",
+      "difficulty": "medium"
+    },
+    {
+      "id": 171,
+      "question": "What is the capital city of Italy?",
+      "options": [
+        "Milan",
+        "Naples",
+        "Rome",
+        "Florence"
+      ],
+      "correct_answer": 2,
+      "explanation": "Rome is the capital of Italy and home to the Vatican City.",
+      "topic": "general_knowledge",
+      "difficulty": "easy"
+    },
+    {
+      "id": 172,
+      "question": "In which year did World War II end?",
+      "options": [
+        "1943",
+        "1944",
+        "1945",
+        "1946"
+      ],
+      "correct_answer": 2,
+      "explanation": "WWII ended in 1945: Germany surrendered 8 May, Japan 2 September.",
+      "topic": "general_knowledge",
+      "difficulty": "easy"
+    },
+    {
+      "id": 173,
+      "question": "What is the most abundant gas in Earth's atmosphere?",
+      "options": [
+        "Oxygen",
+        "Carbon dioxide",
+        "Argon",
+        "Nitrogen"
+      ],
+      "correct_answer": 3,
+      "explanation": "Nitrogen makes up ~78% of Earth's atmosphere.",
+      "topic": "general_knowledge",
+      "difficulty": "easy"
+    },
+    {
+      "id": 174,
+      "question": "Which planet is closest to the Sun?",
+      "options": [
+        "Venus",
+        "Mercury",
+        "Earth",
+        "Mars"
+      ],
+      "correct_answer": 1,
+      "explanation": "Mercury is the closest planet to the Sun.",
+      "topic": "general_knowledge",
+      "difficulty": "easy"
+    },
+    {
+      "id": 175,
+      "question": "How many bones are in the adult human body?",
+      "options": [
+        "206",
+        "212",
+        "196",
+        "180"
+      ],
+      "correct_answer": 0,
+      "explanation": "The adult human body has 206 bones.",
+      "topic": "general_knowledge",
+      "difficulty": "easy"
+    },
+    {
+      "id": 176,
+      "question": "What is the chemical symbol for gold?",
+      "options": [
+        "Go",
+        "Gd",
+        "Au",
+        "Ag"
+      ],
+      "correct_answer": 2,
+      "explanation": "Au comes from the Latin 'aurum' (gold).",
+      "topic": "general_knowledge",
+      "difficulty": "easy"
+    },
+    {
+      "id": 177,
+      "question": "Who painted the Mona Lisa?",
+      "options": [
+        "Michelangelo",
+        "Raphael",
+        "Leonardo da Vinci",
+        "Botticelli"
+      ],
+      "correct_answer": 2,
+      "explanation": "The Mona Lisa was painted by Leonardo da Vinci (~1503–1519), displayed in the Louvre.",
+      "topic": "general_knowledge",
+      "difficulty": "easy"
+    },
+    {
+      "id": 178,
+      "question": "What is the largest organ of the human body?",
+      "options": [
+        "Liver",
+        "Brain",
+        "Skin",
+        "Heart"
+      ],
+      "correct_answer": 2,
+      "explanation": "The skin is the largest organ by surface area and weight.",
+      "topic": "general_knowledge",
+      "difficulty": "easy"
+    },
+    {
+      "id": 179,
+      "question": "What does DNA stand for?",
+      "options": [
+        "Deoxyribonucleic acid",
+        "Dioxynucleic acid",
+        "Deoxyribonitric acid",
+        "Dinucleic acid"
+      ],
+      "correct_answer": 0,
+      "explanation": "DNA = Deoxyribonucleic Acid. It carries the genetic instructions of living organisms.",
+      "topic": "general_knowledge",
+      "difficulty": "easy"
+    },
+    {
+      "id": 180,
+      "question": "In what year did humans first land on the Moon?",
+      "options": [
+        "1965",
+        "1967",
+        "1969",
+        "1971"
+      ],
+      "correct_answer": 2,
+      "explanation": "Apollo 11 landed on the Moon on 20 July 1969. Neil Armstrong was first to walk on it.",
+      "topic": "general_knowledge",
+      "difficulty": "easy"
+    },
+    {
+      "id": 181,
+      "question": "Which blood type is the universal donor?",
+      "options": [
+        "Type A",
+        "Type B",
+        "Type AB",
+        "Type O negative"
+      ],
+      "correct_answer": 3,
+      "explanation": "Type O negative lacks A, B, and Rh antigens — safe to give to any recipient.",
+      "topic": "general_knowledge",
+      "difficulty": "easy"
+    },
+    {
+      "id": 182,
+      "question": "What is the boiling point of water at sea level?",
+      "options": [
+        "90°C",
+        "100°C",
+        "110°C",
+        "95°C"
+      ],
+      "correct_answer": 1,
+      "explanation": "Water boils at 100°C (212°F) at standard atmospheric pressure.",
+      "topic": "general_knowledge",
+      "difficulty": "easy"
+    },
+    {
+      "id": 183,
+      "question": "Which element is essential for haemoglobin formation?",
+      "options": [
+        "Calcium",
+        "Iron",
+        "Zinc",
+        "Magnesium"
+      ],
+      "correct_answer": 1,
+      "explanation": "Iron in the haem group of haemoglobin binds oxygen. Iron deficiency causes anaemia.",
+      "topic": "general_knowledge",
+      "difficulty": "easy"
+    },
+    {
+      "id": 184,
+      "question": "What is the pH of healthy human blood?",
+      "options": [
+        "6.8–7.0",
+        "7.35–7.45",
+        "7.8–8.0",
+        "6.5–7.0"
+      ],
+      "correct_answer": 1,
+      "explanation": "Blood pH is tightly maintained at 7.35–7.45. Outside this range causes acidosis or alkalosis.",
+      "topic": "general_knowledge",
+      "difficulty": "easy"
+    },
+    {
+      "id": 185,
+      "question": "Who developed the theory of general relativity?",
+      "options": [
+        "Isaac Newton",
+        "Niels Bohr",
+        "Albert Einstein",
+        "Max Planck"
+      ],
+      "correct_answer": 2,
+      "explanation": "Einstein published general relativity in 1915, describing gravity as spacetime curvature.",
+      "topic": "general_knowledge",
+      "difficulty": "easy"
+    },
+    {
+      "id": 186,
+      "question": "What is the primary function of red blood cells?",
+      "options": [
+        "Fight infection",
+        "Transport oxygen and CO2",
+        "Produce antibodies",
+        "Regulate blood pressure"
+      ],
+      "correct_answer": 1,
+      "explanation": "Red blood cells transport O2 via haemoglobin and carry CO2 back to the lungs.",
+      "topic": "general_knowledge",
+      "difficulty": "easy"
+    },
+    {
+      "id": 187,
+      "question": "Which organ produces bile?",
+      "options": [
+        "Pancreas",
+        "Gallbladder",
+        "Liver",
+        "Stomach"
+      ],
+      "correct_answer": 2,
+      "explanation": "The liver produces bile; the gallbladder stores and releases it into the small intestine.",
+      "topic": "general_knowledge",
+      "difficulty": "easy"
+    },
+    {
+      "id": 188,
+      "question": "What is the SI unit of temperature?",
+      "options": [
+        "Celsius",
+        "Fahrenheit",
+        "Kelvin",
+        "Rankine"
+      ],
+      "correct_answer": 2,
+      "explanation": "The SI unit of temperature is Kelvin (K). Absolute zero = 0 K = -273.15°C.",
+      "topic": "general_knowledge",
+      "difficulty": "easy"
+    },
+    {
+      "id": 189,
+      "question": "What is hypertension?",
+      "options": [
+        "Low blood pressure",
+        "High blood pressure",
+        "Fast heart rate",
+        "Slow heart rate"
+      ],
+      "correct_answer": 1,
+      "explanation": "Hypertension is persistently high blood pressure (≥140/90 mmHg), a major risk factor for heart disease and stroke.",
+      "topic": "general_knowledge",
+      "difficulty": "easy"
+    },
+    {
+      "id": 190,
+      "question": "Which vitamin is produced in skin in response to sunlight?",
+      "options": [
+        "Vitamin A",
+        "Vitamin B12",
+        "Vitamin C",
+        "Vitamin D"
+      ],
+      "correct_answer": 3,
+      "explanation": "Vitamin D is synthesised in skin exposed to UVB radiation. Essential for calcium absorption and bone health.",
+      "topic": "general_knowledge",
+      "difficulty": "easy"
+    },
+    {
+      "id": 191,
+      "question": "What is the largest planet in our solar system?",
+      "options": [
+        "Saturn",
+        "Uranus",
+        "Neptune",
+        "Jupiter"
+      ],
+      "correct_answer": 3,
+      "explanation": "Jupiter is the largest planet — more massive than all other planets combined.",
+      "topic": "general_knowledge",
+      "difficulty": "easy"
+    },
+    {
+      "id": 192,
+      "question": "What does the hippocampus do?",
+      "options": [
+        "Controls heart rate",
+        "Memory formation and spatial navigation",
+        "Regulates breathing",
+        "Processes visual information"
+      ],
+      "correct_answer": 1,
+      "explanation": "The hippocampus is essential for forming new memories and spatial navigation. Damage causes anterograde amnesia.",
+      "topic": "general_knowledge",
+      "difficulty": "easy"
+    },
+    {
+      "id": 193,
+      "question": "Who discovered penicillin?",
+      "options": [
+        "Louis Pasteur",
+        "Alexander Fleming",
+        "Joseph Lister",
+        "Robert Koch"
+      ],
+      "correct_answer": 1,
+      "explanation": "Fleming discovered penicillin in 1928 when the mould Penicillium notatum inhibited bacteria on a culture plate.",
+      "topic": "general_knowledge",
+      "difficulty": "easy"
+    },
+    {
+      "id": 194,
+      "question": "What is the smallest bone in the human body?",
+      "options": [
+        "Stapes (stirrup)",
+        "Femur",
+        "Tibia",
+        "Radius"
+      ],
+      "correct_answer": 0,
+      "explanation": "The stapes in the middle ear is ~3 mm — the smallest bone in the body.",
+      "topic": "general_knowledge",
+      "difficulty": "easy"
+    },
+    {
+      "id": 195,
+      "question": "What is osmosis?",
+      "options": [
+        "Active transport of solutes",
+        "Movement of water across a semi-permeable membrane from low to high solute concentration",
+        "Movement of solutes only",
+        "Random movement of all molecules"
+      ],
+      "correct_answer": 1,
+      "explanation": "Osmosis: passive movement of water from lower solute concentration to higher solute concentration across a semi-permeable membrane.",
+      "topic": "general_knowledge",
+      "difficulty": "easy"
+    },
+    {
+      "id": 196,
+      "question": "Which neurotransmitter is associated with reward and pleasure?",
+      "options": [
+        "Serotonin",
+        "GABA",
+        "Dopamine",
+        "Acetylcholine"
+      ],
+      "correct_answer": 2,
+      "explanation": "Dopamine is associated with the brain's reward circuits, motivation, and learning. Implicated in addiction.",
+      "topic": "general_knowledge",
+      "difficulty": "easy"
+    },
+    {
+      "id": 197,
+      "question": "What does the thyroid gland produce?",
+      "options": [
+        "Insulin",
+        "Thyroxine (T4) and T3 regulating metabolism",
+        "Red blood cells",
+        "Bile"
+      ],
+      "correct_answer": 1,
+      "explanation": "The thyroid produces T4 and T3, regulating metabolism, heart rate, body temperature, and development.",
+      "topic": "general_knowledge",
+      "difficulty": "easy"
+    },
+    {
+      "id": 198,
+      "question": "How many chambers does the human heart have?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "correct_answer": 2,
+      "explanation": "The human heart has 4 chambers: right and left atria, right and left ventricles.",
+      "topic": "general_knowledge",
+      "difficulty": "easy"
+    },
+    {
+      "id": 199,
+      "question": "What are fossils?",
+      "options": [
+        "Crystals in rock",
+        "Preserved remains or traces of ancient organisms in rock",
+        "Minerals",
+        "Sediments"
+      ],
+      "correct_answer": 1,
+      "explanation": "Fossils are preserved remains of organisms from past geological eras, found in sedimentary rock. Key evidence for evolution.",
+      "topic": "general_knowledge",
+      "difficulty": "easy"
+    },
+    {
+      "id": 200,
+      "question": "Which organ filters waste from the blood?",
+      "options": [
+        "Liver",
+        "Heart",
+        "Kidney",
+        "Lungs"
+      ],
+      "correct_answer": 2,
+      "explanation": "Kidneys filter blood, remove urea and excess water (producing urine), and regulate blood pressure and electrolyte balance.",
+      "topic": "general_knowledge",
+      "difficulty": "easy"
+    },
+    {
+      "id": 201,
+      "question": "What is oncology?",
+      "options": [
+        "Study of bones",
+        "Medical specialty dealing with cancer",
+        "Study of hormones",
+        "Branch dealing with eye diseases"
+      ],
+      "correct_answer": 1,
+      "explanation": "Oncology is the branch of medicine concerned with the study, diagnosis, treatment, and prevention of cancer.",
+      "topic": "general_knowledge",
+      "difficulty": "easy"
+    },
+    {
+      "id": 202,
+      "question": "What is the normal resting heart rate for an adult?",
+      "options": [
+        "40–50 bpm",
+        "60–100 bpm",
+        "100–120 bpm",
+        "120–140 bpm"
+      ],
+      "correct_answer": 1,
+      "explanation": "Normal adult resting heart rate is 60–100 bpm. Athletes may have lower rates due to cardiovascular conditioning.",
+      "topic": "general_knowledge",
+      "difficulty": "easy"
+    },
+    {
+      "id": 203,
+      "question": "Which blood vessel carries blood away from the heart?",
+      "options": [
+        "Vein",
+        "Capillary",
+        "Artery",
+        "Venule"
+      ],
+      "correct_answer": 2,
+      "explanation": "Arteries carry blood away from the heart. Veins carry blood toward the heart.",
+      "topic": "general_knowledge",
+      "difficulty": "easy"
+    },
+    {
+      "id": 204,
+      "question": "What is the chemical formula for table salt?",
+      "options": [
+        "KCl",
+        "NaOH",
+        "NaCl",
+        "MgCl2"
+      ],
+      "correct_answer": 2,
+      "explanation": "Table salt is sodium chloride NaCl — an ionic compound of Na+ and Cl- ions.",
+      "topic": "general_knowledge",
+      "difficulty": "easy"
+    },
+    {
+      "id": 205,
+      "question": "What does MRI stand for?",
+      "options": [
+        "Medical Radiological Imaging",
+        "Magnetic Resonance Imaging",
+        "Molecular Rotation Imaging",
+        "Multiple Radiation Intensity"
+      ],
+      "correct_answer": 1,
+      "explanation": "MRI = Magnetic Resonance Imaging. Uses magnetic fields and radio waves to image internal body structures.",
+      "topic": "general_knowledge",
+      "difficulty": "easy"
+    },
+    {
+      "id": 206,
+      "question": "What is the role of the myelin sheath?",
+      "options": [
+        "Produce neurotransmitters",
+        "Insulate axons and speed up nerve impulse conduction",
+        "Anchor neurons to connective tissue",
+        "Store calcium ions"
+      ],
+      "correct_answer": 1,
+      "explanation": "Myelin insulates axons, enabling fast saltatory conduction of action potentials.",
+      "topic": "general_knowledge",
+      "difficulty": "easy"
+    },
+    {
+      "id": 207,
+      "question": "What is a catalyst?",
+      "options": [
+        "Substance consumed in a reaction",
+        "Substance that speeds up a reaction without being consumed",
+        "Reactant",
+        "Product"
+      ],
+      "correct_answer": 1,
+      "explanation": "A catalyst speeds up a reaction by lowering activation energy. It is not consumed and can be reused.",
+      "topic": "general_knowledge",
+      "difficulty": "easy"
+    },
+    {
+      "id": 208,
+      "question": "What is the medical term for inflammation of the appendix?",
+      "options": [
+        "Colitis",
+        "Appendicitis",
+        "Gastritis",
+        "Peritonitis"
+      ],
+      "correct_answer": 1,
+      "explanation": "Appendicitis is inflammation of the appendix — one of the most common surgical emergencies.",
+      "topic": "general_knowledge",
+      "difficulty": "easy"
+    },
+    {
+      "id": 209,
+      "question": "What is the human genome?",
+      "options": [
+        "Set of proteins in a cell",
+        "Complete set of genetic material in a human cell",
+        "RNA present in a cell",
+        "Chromosomes in sperm only"
+      ],
+      "correct_answer": 1,
+      "explanation": "The human genome is the complete genetic information encoded in DNA, with ~3 billion base pairs and ~20,000–25,000 genes.",
+      "topic": "general_knowledge",
+      "difficulty": "easy"
+    },
+    {
+      "id": 210,
+      "question": "What is a vector in medicine?",
+      "options": [
+        "A direction of force",
+        "An organism transmitting a pathogen between hosts",
+        "A type of antibiotic",
+        "A protein carrier"
+      ],
+      "correct_answer": 1,
+      "explanation": "A medical vector is an organism (e.g. mosquito) that transmits pathogens between hosts. Mosquitoes transmit malaria and dengue.",
+      "topic": "general_knowledge",
+      "difficulty": "easy"
+    },
+    {
+      "id": 211,
+      "question": "What is the study of fungi called?",
+      "options": [
+        "Botany",
+        "Virology",
+        "Mycology",
+        "Parasitology"
+      ],
+      "correct_answer": 2,
+      "explanation": "Mycology is the scientific study of fungi.",
+      "topic": "general_knowledge",
+      "difficulty": "easy"
+    }
+  ]
+}
