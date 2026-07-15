@@ -1,6 +1,6 @@
 {
-  "version": 1,
-  "total": 211,
+  "version": 2,
+  "total": 212,
   "questions": [
     {
       "id": 1,
@@ -2953,6 +2953,21 @@
       ],
       "correct_answer": 2,
       "explanation": "Mycology is the scientific study of fungi.",
+      "topic": "general_knowledge",
+      "difficulty": "easy"
+    },
+    {
+      "id": 212,
+      "question": "Preliminary global average temperatures taken so far in June are nearly 1°C (1.8°F) above levels previously recorded for the same month, going back to 1979. While the month is not yet complete and may not set a new June record, climate scientists say it follows a pattern of strengthening global heating that could see this year named the hottest ever recorded, topping 2016. The long-term warming conditions caused by the burning of fossil fuels will likely receive a further pulse of heat via El Niño, a naturally reoccurring phenomenon where sections of the Pacific Ocean heat up, typically causing temperatures to spike across the world. According to the text, which one of the following is true?",
+      "options": [
+        "A) The June temperature this year is consistent with an observed trend.",
+        "B) June 1979 was the hottest month to date.",
+        "C) Temperatures in June are not related to the El Niño phenomenon.",
+        "D) The El Niño phenomenon limits the effects of burning fossil fuels.",
+        "E) This year, June will be the hottest month on record since 1979."
+      ],
+      "correct_answer": 0,
+      "explanation": "The text explicitly states that the temperatures follow 'a pattern of strengthening global heating' due to fossil fuels, with El Niño providing an additional boost. This directly supports option A as true. Other options contradict the passage (e.g., it does not claim a new record is guaranteed, and El Niño adds to, rather than limits, warming).",
       "topic": "general_knowledge",
       "difficulty": "easy"
     }
